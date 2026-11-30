@@ -63,9 +63,3 @@ print(result)
 salaries = [25000, 45000, 32000, 60000, 38000]
 result=sum(salaries)
 print(result)
-employee_ids = [101, 102, 103, 101, 104, 102, 105]
-result=set(employee_ids)
-print(result)
-employee_ids = {101, 102, 103, 104}
-employee_ids.add(105)
-print(employee_ids)
