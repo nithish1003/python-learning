@@ -99,3 +99,99 @@
 # }
 # result=len(employee)
 # print(result)
+# employees = [
+#     {
+#         "id": 101,
+#         "name": "Arun",
+#         "skills": ("Python", "Django", "SQL")
+#     },
+#     {
+#         "id": 102,
+#         "name": "Kumar",
+#         "skills": ("Python", "React", "JavaScript")
+#     },
+#     {
+#         "id": 103,
+#         "name": "Priya",
+#         "skills": ("Django", "SQL", "React")
+#     }
+# ]
+# for e in employees:
+#     if e['id']==102:
+#         print(e['name'])
+#         break
+#
+# employees = [
+#     {
+#         "id": 101,
+#         "name": "Arun",
+#         "skills": ("Python", "Django", "SQL")
+#     },
+#     {
+#         "id": 102,
+#         "name": "Kumar",
+#         "skills": ("Python", "React", "JavaScript")
+#     },
+#     {
+#         "id": 103,
+#         "name": "Priya",
+#         "skills": ("Django", "SQL", "React")
+#     }
+#     ]
+# list1=[]
+# for emp in employees:
+#     list1.append(emp["name"])
+# print(list1)
+# employees = [
+#     {
+#         "id": 101,
+#         "name": "Arun",
+#         "skills": ("Python", "Django", "SQL")
+#     },
+#     {
+#         "id": 102,
+#         "name": "Kumar",
+#         "skills": ("Python", "React", "JavaScript")
+#     },
+#     {
+#         "id": 103,
+#         "name": "Priya",
+#         "skills": ("Django", "SQL", "React")
+#     }
+#     ]
+# for emp in employees:
+#     if "Python" in emp["skills"]:
+#         print(emp["name"])
+employees = [
+    {
+        "id": 101,
+        "name": "Arun",
+        "skills": ("Python", "Django", "SQL")
+    },
+    {
+        "id": 102,
+        "name": "Kumar",
+        "skills": ("Python", "React", "JavaScript")
+    },
+    {
+        "id": 103,
+        "name": "Priya",
+        "skills": ("Django", "SQL", "React")
+    }
+    ]
+# count=0
+# for emp in employees:
+#     if "Django" in emp["skills"]:
+#         count+=1
+# print(count)
+# new=dict()
+# for emp in employees:
+#     name=emp["name"]
+#     skill_count=len(emp["skills"])
+#     new[name]=skill_count
+# print(new)
+new=set()
+for emp in employees:
+    if len(emp["skills"])>2:
+        new.add(emp["name"])
+print(new)
