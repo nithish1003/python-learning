@@ -99,3 +99,68 @@
 #         dup+=i
 #         print(i)
 
+# sentence = "Python is easy".split()
+# result=""
+#
+# for word in sentence:
+#     rev=""
+#     for letter in word:
+#         rev=letter+rev
+#     result=result+rev+" "
+#
+# print(result)
+
+# sentence = "Python is easy to learn".split()
+# rev=""
+# for word in sentence:
+#     rev=word+" "+rev
+# print(rev)
+# word = "programming"
+# dup=[]
+# max_count=0
+# max_letter=""
+# for letter in word:
+#     if letter not in dup:
+#         dup.append(letter)
+#         count=0
+#         for char in word:
+#             if char==letter:
+#                 count+=1
+#         if count>max_count:
+#             max_count=count
+#             max_letter=letter
+# print(max_letter)
+# print(max_count)
+# word = "programming"
+# dup=[]
+# for w  in word:
+#     if w not in dup:
+#         dup.append(w)
+#         count=0
+#         for c in word:
+#             if c==w:
+#                 count+=1
+#         if count==1:
+#             print(w)
+#             break
+word = "programming"
+dup=[]
+for w in word:
+    if w not in dup:
+        dup.append(w)
+        count=0
+        for c in word:
+            if c==w:
+                count+=1
+        if count==2:
+            print(w,count)
+
+
+
+
+
+
+
+
+
+
